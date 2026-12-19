@@ -1,0 +1,43 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>RNLBot - Terms of Service</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      max-width: 800px;
+      margin: 50px auto;
+      padding: 20px;
+      line-height: 1.7;
+      background: #f5f5f5;
+      color: #222;
+    }
+    h1, h2 { color: #5865F2; }
+  </style>
+</head>
+<body>
+  <h1>RNLBot - Terms of Service</h1>
+  <p>Last Updated: December 19, 2026</p>
+
+  <h2>1. Acceptance of Terms</h2>
+  <p>By using RNLBot, you agree to these Terms of Service.</p>
+
+  <h2>2. Acceptable Use</h2>
+  <p>You agree not to misuse the bot, abuse its features, or use it for illegal activities.</p>
+
+  <h2>3. Availability</h2>
+  <p>RNLBot is provided "as is". We do not guarantee uninterrupted availability.</p>
+
+  <h2>4. Termination</h2>
+  <p>We reserve the right to restrict access to RNLBot if these terms are violated.</p>
+
+  <h2>5. Changes to Terms</h2>
+  <p>These terms may be updated at any time.</p>
+
+  <h2>6. Contact</h2>
+  <p>For questions, please contact the RNLBot support team through our official Discord server.</p>
+</body>
+</html>
